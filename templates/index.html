@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake Job Posting Detector</title>
+</head>
+<body style="font-family: Arial; padding: 30px;">
+    <h2>Fake Job Posting Detector (ML + Flask)</h2>
+    <form method="post" action="/predict">
+        <textarea name="jobdesc" rows="10" cols="80" placeholder="Paste job description here..."></textarea><br><br>
+        <input type="submit" value="Check" />
+    </form>
+    {% if prediction %}
+        <h3>Result: {{ prediction }}</h3>
+    {% endif %}
+</body>
+</html>
